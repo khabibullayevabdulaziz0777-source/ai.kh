@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "http";
-import { handleChatStream } from "../../lib/gemini";
+import { handleChatStream } from "../../lib/gemini.js";
 
 interface VercelReq extends IncomingMessage {
   body?: unknown;
